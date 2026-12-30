@@ -1,0 +1,52 @@
+@font-face{font-family:'ReelSans';font-weight:400;src:url('/static/IBMPlexSansArabic-Regular.ttf') format('truetype')}
+@font-face{font-family:'ReelSans';font-weight:700;src:url('/static/IBMPlexSansArabic-Bold.ttf') format('truetype')}
+:root{--ink:#1E1424;--ink2:#6B5C72;--paper:#F6F1F3;--card:#FFFFFF;--line:rgba(30,20,36,.12);
+  --rose:#C4406E;--lilac:#F0E4EC;--plum:#2A1B31}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'ReelSans',system-ui,sans-serif;background:var(--paper);color:var(--ink);padding:26px clamp(18px,3vw,48px) 46px;line-height:1.55}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:12px}
+.mark .reel{width:13px;height:13px;border-radius:50%;border:3px solid var(--rose)}
+.mark strong{font-size:21px;letter-spacing:-.01em}
+.mark .sub{font-size:12.5px;color:var(--ink2)}
+.lang{display:flex;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;font:inherit;font-size:12.5px;color:var(--ink2);padding:7px 15px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--ink);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 404px;gap:clamp(22px,3vw,44px);margin-top:36px;align-items:start}
+h1{font-size:clamp(28px,3.2vw,42px);line-height:1.1;letter-spacing:-.025em}
+.lede{margin-top:12px;color:var(--ink2);font-size:14.5px;max-width:52ch}
+.pick{margin-top:24px;position:relative}
+#search{width:100%;font:inherit;font-size:15px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+#search:focus{outline:2px solid rgba(196,64,110,.3);outline-offset:1px}
+.results{list-style:none;position:absolute;z-index:5;left:0;right:0;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 40px -24px rgba(30,20,36,.5);max-height:280px;overflow:auto}
+.results li{padding:10px 14px;font-size:13.5px;cursor:pointer;border-bottom:1px solid rgba(30,20,36,.06)}
+.results li:hover{background:var(--lilac)}
+.chosen{margin-top:26px}
+.cap{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;min-height:34px}
+.chips button{display:flex;align-items:center;gap:8px;font:inherit;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+.chips button i{font-style:normal;color:var(--rose)}
+.hint{margin-top:12px;font-size:12px;color:var(--ink2)}
+.rail{position:sticky;top:22px;display:grid;gap:14px}
+.panel{background:var(--plum);color:#F6F1F3;border-radius:20px;padding:22px 22px 18px}
+.panel .cap{color:rgba(246,241,243,.55)}
+.list{list-style:none;margin-top:10px;display:grid;gap:2px;counter-reset:n}
+.list li{display:grid;grid-template-columns:22px minmax(0,1fr) 44px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(246,241,243,.1)}
+.list li:last-child{border-bottom:0}
+.list .n{font-size:11px;color:rgba(246,241,243,.4);font-variant-numeric:tabular-nums}
+.list .t{font-size:13.5px;line-height:1.25}
+.list .g{display:block;font-size:10.5px;color:rgba(246,241,243,.5);margin-top:3px}
+.list .bar{height:4px;background:rgba(246,241,243,.15);border-radius:2px;overflow:hidden;margin-top:5px}
+.list .bar i{display:block;height:100%;background:var(--rose)}
+.list .s{font-size:11.5px;text-align:end;color:rgba(246,241,243,.75);font-variant-numeric:tabular-nums}
+.empty{font-size:13px;color:rgba(246,241,243,.5);padding:18px 0 6px}
+.facts{display:grid;gap:9px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.facts div{display:flex;align-items:baseline;gap:10px}
+.facts b{font-size:15px;min-width:56px;font-variant-numeric:tabular-nums}
+.facts span{font-size:11.5px;color:var(--ink2)}
+.fine{font-size:11.5px;color:var(--ink2);line-height:1.45}
+[dir=rtl] body{line-height:1.75}
+[dir=rtl] .cap{letter-spacing:0}
+[dir=rtl] .list li{grid-template-columns:minmax(0,1fr) 44px 22px}
+[dir=rtl] .list .s{text-align:start}
+@media(max-width:900px){main{grid-template-columns:1fr}.rail{position:static;order:-1}}

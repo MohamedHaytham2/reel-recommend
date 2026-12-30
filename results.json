@@ -1,0 +1,72 @@
+{
+  "ratings": 100836,
+  "users": 610,
+  "movies": 9742,
+  "train_ratings": 80419,
+  "test_ratings": 20361,
+  "chosen": {
+    "like_threshold": 4.0,
+    "shrink": 0.0
+  },
+  "dev": [
+    {
+      "like_threshold": 3.5,
+      "shrink": 0.0,
+      "precision": 11.07,
+      "recall": 3.21,
+      "pop_precision": 8.06,
+      "pop_recall": 2.34,
+      "users": 299
+    },
+    {
+      "like_threshold": 3.5,
+      "shrink": 0.02,
+      "precision": 5.18,
+      "recall": 1.5,
+      "pop_precision": 8.06,
+      "pop_recall": 2.34,
+      "users": 299
+    },
+    {
+      "like_threshold": 3.5,
+      "shrink": 0.1,
+      "precision": 1.34,
+      "recall": 0.39,
+      "pop_precision": 8.06,
+      "pop_recall": 2.34,
+      "users": 299
+    },
+    {
+      "like_threshold": 4.0,
+      "shrink": 0.0,
+      "precision": 11.1,
+      "recall": 3.22,
+      "pop_precision": 8.33,
+      "pop_recall": 2.42,
+      "users": 299
+    },
+    {
+      "like_threshold": 4.0,
+      "shrink": 0.02,
+      "precision": 5.42,
+      "recall": 1.57,
+      "pop_precision": 8.33,
+      "pop_recall": 2.42,
+      "users": 299
+    },
+    {
+      "like_threshold": 4.0,
+      "shrink": 0.1,
+      "precision": 1.4,
+      "recall": 0.41,
+      "pop_precision": 8.33,
+      "pop_recall": 2.42,
+      "users": 299
+    }
+  ],
+  "test_users": 297,
+  "precision_at_10": 11.2,
+  "recall_at_10": 4.0,
+  "popularity_precision_at_10": 7.5,
+  "popularity_recall_at_10": 2.7
+}

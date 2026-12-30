@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel — ten films that fit the ones you liked</title>
+<link rel="stylesheet" href="/static/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="mark"><span class="reel"></span><strong>Reel</strong><span class="sub" data-i="tagline">ten films that fit the ones you liked</span></div>
+  <div class="lang"><button id="en" class="on">English</button><button id="ar">العربية</button></div>
+</header>
+
+<main>
+  <section class="left">
+    <h1 data-i="h1">Pick three you loved.</h1>
+    <p class="lede" data-i="lede">Reel compares what 610 people rated highly, finds the films that sit next to your picks, and ranks ten of them. No account, no genres to tick.</p>
+
+    <div class="pick">
+      <input id="search" type="text" autocomplete="off" data-i-ph="ph" placeholder="search a film you liked">
+      <ul id="results" class="results" hidden></ul>
+    </div>
+
+    <div class="chosen">
+      <p class="cap" data-i="chosen">Your picks</p>
+      <div id="chips" class="chips"></div>
+      <p class="hint" data-i="hint">Add two or three for a sharper list. One is enough to start.</p>
+    </div>
+  </section>
+
+  <aside class="rail">
+    <div class="panel">
+      <p class="cap" data-i="list">The list</p>
+      <ol id="list" class="list"></ol>
+      <p class="empty" id="empty" data-i="empty">Add a film and the list fills in.</p>
+    </div>
+    <div class="facts">
+      <div><b id="p10">—</b><span data-i="fp">hit rate in the top ten, held-out half</span></div>
+      <div><b id="ppop">—</b><span data-i="fpop">the same measure for plain popularity</span></div>
+      <div><b id="users">—</b><span data-i="fusers">users scored, newest fifth held out</span></div>
+    </div>
+    <p class="fine" data-i="fine">Item-item cosine over likes only, built from 80,419 ratings. The variant was chosen on half the users and scored on the other half, which is the number on the card.</p>
+  </aside>
+</main>
+<script src="/static/app.js?v=1"></script>
+</body>
+</html>
